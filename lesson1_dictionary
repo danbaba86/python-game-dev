@@ -1,0 +1,38 @@
+import pygame
+
+pygame.init()
+fruits = {
+    "Apple": "Red",
+    "Banana": "Yellow",
+    "Mango": "Amber",
+    "Pear": "Green"
+}
+print("Apple color:",fruits["Apple"])
+print("Banana color:",fruits["Banana"])
+print("Mango color:",fruits["Mango"])
+print("Pear color:",fruits["Pear"])
+
+fruits["grapes"] = "purple"
+fruits["orange"] = "orange"
+
+print("grapes color:",fruits["grapes"])
+print("orange color:",fruits["orange"])
+
+print("pealing banana")
+
+fruits["Banana"] = "pale Yellow"
+
+print("Banana color:",fruits["Banana"])
+
+del fruits["orange"]
+
+print("Keys:", fruits.keys())
+print("Values:", fruits.values())
+print("Items:",fruits.items())
+print("Apple" in fruits)
+print("Orange" in fruits)
+
+for key,value in fruits.items():
+    print(key,":",value)
+
+pygame.quit()
